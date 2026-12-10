@@ -45,6 +45,20 @@ No corrective-action closure or actual risk reduction is implied by this chain. 
 
 Third-party risk management · asset classification · likelihood-impact scoring · risk treatment · ISO 27001 and ISMS documentation · Statement of Applicability · sample-based audit testing · corrective action tracking · business impact analysis · recovery objectives · SOC 2 evidence planning · Excel reporting.
 
+## Related Cybersecurity Case Study
+
+### AIIMS Ransomware Attack — Threat Model & Control Gap Analysis
+
+An evidence-based cybersecurity case study covering:
+
+- MITRE ATT&CK threat mapping
+- ISO 27001 security control mapping
+- Security control gap analysis
+- Regulatory impact analysis
+- Risk mitigation and remediation recommendations
+
+[View Complete Case Study](https://github.com/NeerajBharambe/portfolio/tree/main/project-2-aiims-threat-model)
+
 ## How to explore
 
 1. Start with the TPRM or enterprise risk module.
