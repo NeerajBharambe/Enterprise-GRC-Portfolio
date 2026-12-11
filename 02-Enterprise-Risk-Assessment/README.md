@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../01-Third-Party-Risk-Management/README.md) · [Next module](../03-ISO27001-Readiness/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora — Enterprise Information Security Risk Assessment
+
+**MODULE 02 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 8 assets | 16 risk scenarios | 3 unassessed residual risks | 16 proposed treatment actions |
+|:---:|:---:|:---:|:---:|
 
 ## Overview
 Assisted portfolio simulation for a fictional fintech company with 350 employees. The workbook covers eight assets and sixteen hypothetical risk scenarios. It is not a real audit, client engagement, or certification assessment.
@@ -34,7 +39,7 @@ A-007 → TV-013 → ER-013 → CA-013 → RT-013. Backup isolation weakness: in
 
 ## Files
 - Finora_Enterprise_Risk_Assessment_Final.xlsx — eight interconnected worksheets.
-- README.md — overview and limitations (rename this file when uploading).
+- README.md — overview and limitations.
 
 ## Reference
 ISO Annex A control reference guide: https://www.isms.online/iso-27001/annex-a-2022/
