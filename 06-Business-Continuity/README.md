@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../05-ISMS-Documentation/README.md) · [Next module](../07-SOC2-Readiness/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora — Business Continuity Management & Disaster Recovery
+
+**MODULE 06 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 6 business processes | 7 supporting service targets | 5 exercise records | 6 open actions |
+|:---:|:---:|:---:|:---:|
 
 AI-assisted portfolio simulation for a fictional fintech organization of 350 employees. Fictional assessment snapshot: 28 December 2026.
 
