@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../02-Enterprise-Risk-Assessment/README.md) · [Next module](../04-Internal-Audit/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora — ISO/IEC 27001:2022 ISMS Readiness and Statement of Applicability
+
+**MODULE 03 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 30 clause review entries | 93 Annex A references | 123 evidence requests | Draft SoA |
+|:---:|:---:|:---:|:---:|
 
 Assisted portfolio simulation for a fictional fintech organization. This is a draft readiness assessment and proposed implementation plan, not an implemented ISMS, actual audit or certification.
 
