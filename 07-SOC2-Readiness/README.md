@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../06-Business-Continuity/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora — SOC 2 Readiness Assessment
+
+**MODULE 07 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 36 criteria mappings | 12 selected diagnostic tests | 33 follow-up actions | No attestation |
+|:---:|:---:|:---:|:---:|
 
 AI-assisted fictional portfolio simulation. No actual audit or attestation has been performed.
 
