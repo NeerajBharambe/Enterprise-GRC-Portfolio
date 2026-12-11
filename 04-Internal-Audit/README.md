@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../03-ISO27001-Readiness/README.md) · [Next module](../05-ISMS-Documentation/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora — Internal Audit & Security Control Testing
+
+**MODULE 04 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 12 procedures | 135 synthetic sample items | 17 exceptions | 3 pass · 6 fail · 3 not tested |
+|:---:|:---:|:---:|:---:|
 
 AI-assisted GRC portfolio simulation for a fictional fintech organization. The engagement uses a simulated future audit snapshot of 21 December 2026 and selected risk-based tests, not a full ISMS audit or certification assessment.
 
