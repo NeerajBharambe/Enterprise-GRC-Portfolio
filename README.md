@@ -1,8 +1,18 @@
+![Enterprise GRC Portfolio — Neeraj Bharambe](assets/banner.svg)
+
+<p align="center"><a href="https://github.com/NeerajBharambe">GitHub profile</a> · <a href="https://www.linkedin.com/in/neerajbharambe/">LinkedIn</a></p>
+
 # Enterprise GRC & Information Security Management
 
-**Finora Technologies | Integrated GRC learning case study**
-
 An AI-assisted portfolio simulation for a fictional fintech organization with 350 employees. This case study explores how governance, risk and compliance processes connect across vendor management, information security, assurance and operational resilience. All organizations, evidence, samples, observations, dates and proposed decisions in the case are fictional or illustrative.
+
+## Portfolio at a glance
+
+| 7 modules | 5 vendors | 16 enterprise risk scenarios | 12 audit procedures |
+|:---:|:---:|:---:|:---:|
+| Integrated GRC scope | Simulated due diligence | Risk assessment | Simulated control testing |
+
+**Start here:** [Module index](#explore-the-seven-modules) · [Traceability example](#a-traceable-example-backup-isolation) · [Dashboard previews](#selected-previews) · [Scope and limitations](#limitations-and-authorship)
 
 ## Explore the seven modules
 
@@ -18,7 +28,9 @@ An AI-assisted portfolio simulation for a fictional fintech organization with 35
 
 ## Case study workflow
 
-Vendor and enterprise risk assessments → risk-based control selection and ISMS planning → internal audit and evidence review → draft policies and SOPs → continuity planning and recovery exercises → SOC 2 readiness.
+![GRC lifecycle: risk assessment, control selection, audit, governance, resilience and readiness](assets/lifecycle.svg)
+
+The modules connect risk assessment to control design, evidence review, governance and recovery planning. This is an illustrative learning sequence, not a prescribed implementation order.
 
 ### A traceable example: backup isolation
 
@@ -35,11 +47,13 @@ No corrective-action closure or actual risk reduction is implied by this chain. 
 
 ## Selected previews
 
-### Enterprise risk dashboard
-![Enterprise risk assessment dashboard](02-Enterprise-Risk-Assessment/preview.png)
+<table>
+<tr><td width="50%"><strong>Vendor risk</strong><br/><a href="01-Third-Party-Risk-Management/README.md"><img src="01-Third-Party-Risk-Management/preview.png" alt="Vendor risk dashboard"/></a></td><td width="50%"><strong>Enterprise risk</strong><br/><a href="02-Enterprise-Risk-Assessment/README.md"><img src="02-Enterprise-Risk-Assessment/preview.png" alt="Enterprise risk dashboard"/></a></td></tr>
+<tr><td><strong>ISO 27001 readiness</strong><br/><a href="03-ISO27001-Readiness/README.md"><img src="03-ISO27001-Readiness/preview.png" alt="ISO readiness dashboard"/></a></td><td><strong>Internal audit</strong><br/><a href="04-Internal-Audit/README.md"><img src="04-Internal-Audit/preview.png" alt="Internal audit dashboard"/></a></td></tr>
+<tr><td><strong>Business continuity</strong><br/><a href="06-Business-Continuity/README.md"><img src="06-Business-Continuity/preview.png" alt="Business continuity dashboard"/></a></td><td><strong>SOC 2 readiness</strong><br/><a href="07-SOC2-Readiness/README.md"><img src="07-SOC2-Readiness/preview.png" alt="SOC 2 readiness dashboard"/></a></td></tr>
+</table>
 
-### Internal audit dashboard
-![Internal audit dashboard](04-Internal-Audit/preview.png)
+Click a preview to explore the module and its original workbook. All figures are simulated.
 
 ## Skills explored
 
@@ -57,7 +71,7 @@ An evidence-based cybersecurity case study covering:
 - Regulatory impact analysis
 - Risk mitigation and remediation recommendations
 
-[View Complete Case Study](https://github.com/NeerajBharambe/portfolio/tree/main/project-2-aiims-threat-model)
+[View Complete Case Study](https://github.com/NeerajBharambe/Cybersecurity-SOC-Portfolio/tree/main/project-2-aiims-threat-model)
 
 ## How to explore
 
