@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Previous module](../04-Internal-Audit/README.md) · [Next module](../06-Business-Continuity/README.md) · [Deliverables](#open-the-deliverables)
 
 # Finora — Security Policies, SOPs & ISMS Document Control
+
+**MODULE 05 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 6 draft policies | 6 draft SOPs | 12 proposed review actions | No approvals recorded |
+|:---:|:---:|:---:|:---:|
 
 AI-assisted portfolio simulation for a fictional 350-employee fintech company. Project 5 builds on the previous TPRM, enterprise risk, ISO 27001 readiness and internal audit exercises. Earlier fictional assessment snapshots are design inputs, not real events occurring on the draft date.
 
