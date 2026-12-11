@@ -1,6 +1,11 @@
-[Back to portfolio](../README.md)
+[← Portfolio home](../README.md) · [Next module](../02-Enterprise-Risk-Assessment/README.md) · [Deliverables](#open-the-deliverables) · [Preview](#workbook-preview)
 
 # Finora Technologies — Third-Party Risk Management (TPRM)
+
+**MODULE 01 / 07 · FINORA TECHNOLOGIES · SIMULATED CASE STUDY**
+
+| 5 vendors | 24 questionnaire items | 18 simulated risks | Production onboarding on hold |
+|:---:|:---:|:---:|:---:|
 
 A simulated GRC portfolio case study for a fictional 350-employee fintech organization. The objective is to evaluate third-party exposure, assess a high-risk HR SaaS supplier, track corrective actions, and recommend an evidence-based onboarding decision.
 
